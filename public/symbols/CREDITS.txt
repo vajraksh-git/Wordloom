@@ -1,0 +1,12 @@
+Mulberry Symbols 3.6.1 by Steve Lee
+https://mulberrysymbols.org/
+https://github.com/mulberrysymbols/mulberry-symbols/releases/tag/v3.6.1
+
+The symbols and the adapted stop.svg are licensed under CC BY-SA 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+The SVGs retain their original EN-symbols filenames and content except for
+stop.svg, which Wordloom adapted from right_hand.svg by removing the other
+hand and arrow and cropping the viewBox to the raised hand.
+
+Wordloom created child.svg for the learning activities under CC BY-SA 4.0.

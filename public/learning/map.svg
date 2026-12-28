@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100" stroke="#203a31" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <path fill="#dfedf4" d="M10 24L42 12L78 24L110 12V72L78 85L42 72L10 85Z"/><path fill="#8eb5a5" d="M10 24L42 12L78 24L76 41L42 32L10 45ZM78 64L109 43V72L78 85L42 72L42 57Z"/><path d="M42 12V72M78 24V85"/><path stroke-dasharray="3 7" d="M22 63Q45 29 65 50T94 30"/><path d="M88 26l12 12m0-12L88 38"/>
+</svg>

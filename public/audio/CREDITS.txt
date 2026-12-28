@@ -1,0 +1,27 @@
+Open Letter Sounds by Purple Computer
+https://github.com/purplecomputerorg/openlettersounds
+https://github.com/purplecomputerorg/openlettersounds/blob/main/sounds/LICENSE
+CC0 1.0 Universal. The 14 WAV files are unchanged from sounds/en-us/marin.
+The publisher marks these selections as human-reviewed. They were generated
+with OpenAI's marin voice. Wordloom uses the publisher's review status.
+https://github.com/purplecomputerorg/openlettersounds/blob/main/sounds/en-us/marin/sounds.json
+
+Wordloom uses g-release.wav for the final /g/ in frog and dog. It is the
+first 160 ms of g.wav, faded over the last 4 ms to remove the voiced tail
+after the release. The original WAV is retained. The publisher's review
+applies to the original recording. The excerpt needs a listening check.
+
+US English short vowels and consonants. The same /k/ recording serves c in
+cat and ck in duck. The library lacks /ʃ/ and /i/ for fish, beat and seat.
+Those words have whole-word audio only. Sound Lab checks are educator-led.
+
+Kokoro-82M v1.0 by hexgrad
+https://huggingface.co/hexgrad/Kokoro-82M
+https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX
+Apache 2.0 model weights. Wordloom generated the speech MP3 files locally
+from its fixed text with the US English af_heart voice, Misaki English
+pronunciation, speed 0.92 and 24 kHz mono audio at 48 kbps. The application
+ships recordings only. The model card credits Koniwa and SIWIS training data.
+
+Voice ratings estimate training data quality. Short words and isolated
+consonants need listening checks by an educator familiar with US English.

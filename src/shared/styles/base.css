@@ -1,0 +1,43 @@
+@import "tailwindcss";
+@import "./tokens.css";
+@import "./editorial.css";
+
+@layer base {
+  body {
+    @apply bg-canvas text-ink font-sans;
+    font-size: 1.125rem;
+  }
+
+  [data-text="large"] {
+    font-size: 1.25rem;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-ink);
+    outline-offset: 3px;
+  }
+
+  button, input, textarea {
+    font: inherit;
+  }
+
+  button, a, input[type="checkbox"] {
+    cursor: pointer;
+  }
+
+  textarea {
+    @apply w-full rounded-control border border-muted bg-surface p-4;
+  }
+}
+
+[data-motion="reduced"] {
+  --tap-duration: 0ms;
+  --support-duration: 0ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --tap-duration: 0ms;
+    --support-duration: 0ms;
+  }
+}

@@ -1,0 +1,36 @@
+@theme {
+  --color-canvas: #F7F5EF;
+  --color-surface: #FFFFFF;
+  --color-ink: #203A31;
+  --color-primary: #275A46;
+  --color-primary-hover: #1E4938;
+  --color-muted: #52635C;
+  --color-line: #D8DED4;
+  --color-lavender: #E9E3F5;
+  --color-ochre: #F2E6CF;
+  --color-sage: #DFECE1;
+  --color-sky: #DFEDF4;
+  --color-clay: #EADDD5;
+  --font-sans: "Segoe UI", system-ui, sans-serif;
+  --font-serif: Georgia, "Times New Roman", serif;
+  --radius-control: 0.5rem;
+  --radius-panel: 0.75rem;
+  --shadow-raised: 0 2px 4px rgb(32 58 49 / 10%);
+  --container-screen: 1240px;
+}
+
+:root {
+  --target-size: 3rem;
+  --tile-size: 5rem;
+  --tap-duration: 120ms;
+  --support-duration: 240ms;
+}
+
+[data-contrast="high"] {
+  --color-canvas: #FFFFFF;
+  --color-ink: #000000;
+  --color-primary: #003B25;
+  --color-primary-hover: #001F14;
+  --color-muted: #202020;
+  --color-line: #000000;
+}

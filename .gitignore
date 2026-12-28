@@ -1,0 +1,15 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+*.tsbuildinfo
+*.log
+.env.local
+docs/
+AGENTS.md
+scripts/
+tests/
+*.test.ts
+playwright.config.ts
+eslint.config.js
+.env*
